@@ -13,13 +13,8 @@
 - vallltru@uoslife.team
 <br><br><br>
 
-## Stacks
-
-### Environment
-<img height=48 alt="Environment" src="https://github.com/user-attachments/assets/465f3edc-9d6d-436b-a1c5-c878c2b75203">
-
-### Development
-<img height=48 alt="Development" src="https://github.com/user-attachments/assets/2962f261-ac93-49e5-9f74-a1b02ecd88f0">
+## Tech Stack
+<img height=48 alt="Tech Stack" src="https://github.com/user-attachments/assets/43c04ced-7f18-4b19-bae7-5de5231218a1">
 <br><br><br>
 
 <!-- ## 💫 Stats -->
